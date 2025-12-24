@@ -1,10 +1,12 @@
 package com.ext.android_countdownview
 
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.ext.countdownview.CountdownView
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -16,5 +18,11 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        val countdownView = findViewById<CountdownView>(R.id.countdownView)
+        countdownView.onFinishListener = {
+            Toast.makeText(this, "Finished!", Toast.LENGTH_SHORT).show()
+        }
+
+
     }
 }

@@ -1,0 +1,24 @@
+<resources>
+
+    <declare-styleable name="CountdownView">
+
+        <!-- Time -->
+        <attr name="cv_duration" format="integer" /> <!-- seconds -->
+        <attr name="cv_autoStart" format="boolean" />
+
+        <!-- Format -->
+        <attr name="cv_showHours" format="boolean" />
+
+        <!-- Circle -->
+        <attr name="cv_showCircle" format="boolean" />
+        <attr name="cv_circleColor" format="color" />
+        <attr name="cv_progressColor" format="color" />
+        <attr name="cv_strokeWidth" format="dimension" />
+
+        <!-- Text -->
+        <attr name="cv_textColor" format="color" />
+        <attr name="cv_textSize" format="dimension" />
+
+    </declare-styleable>
+
+</resources>
